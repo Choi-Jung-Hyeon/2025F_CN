@@ -1,0 +1,29 @@
+{
+  "algorithm": "reno_custom",
+  "duration": 30,
+  "throughputs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "total_throughput": 0.0,
+  "link_utilization": 0.0,
+  "fairness_index": 0.0,
+  "latencies": [
+    1491.401,
+    1968.932,
+    1957.44,
+    1987.356,
+    1980.73,
+    2767.619,
+    459.759,
+    205.756,
+    205.707
+  ]
+}
